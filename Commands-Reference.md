@@ -28,13 +28,13 @@ If you need to roll multiple different dies to add their result together you can
 
 Operators:
 
-**add **- Adds the result of two dies.
+**add** - Adds the result of two dies.
 
-**sub **- Subtracts the result of two dies.
+**sub** - Subtracts the result of two dies.
 
-**adv **- Choses the die with advantage from a roll of two dies.
+**adv** - Choses the die with advantage from a roll of two dies.
 
-**dis **- Choses the die with disadvantage from a roll of two dies.
+**dis** - Choses the die with disadvantage from a roll of two dies.
 
 
 
