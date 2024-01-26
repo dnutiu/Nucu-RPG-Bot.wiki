@@ -56,5 +56,15 @@ The command will roll the die two times and picks the one which has disadvantage
 .roll_disadvantage d20
 ```
 
+# (Interactive) Pathfinder Wiki Commands
 
+The pathfinder wiki command allows you to search the [Pathfinder Wiki](https://pathfinderwiki.com/wiki/Pathfinder_Wiki) without leaving the discord channel.
 
+### pf-wiki-lookup
+
+Looks up a page on the wiki and outputs the link to that page onto the channel.
+
+Example usage:
+```
+/pf-wiki-lookup query query: Zombie
+```
