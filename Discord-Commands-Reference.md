@@ -1,6 +1,10 @@
 This following pages serves as a reference for the bots commands.
 
-# Dice Commands
+# Simple Commands
+
+## Dice commands
+
+The dice commands lets you roll dices.
 
 ### roll, r - Rolls one or more dies.
 
@@ -56,7 +60,11 @@ The command will roll the die two times and picks the one which has disadvantage
 .roll_disadvantage d20
 ```
 
-# (Interactive) Pathfinder Wiki Commands
+# Interactive Commands
+
+Interactive commands come with autocompletes and custom/optional parameters.
+
+## Pathfinder Wiki Commands
 
 The pathfinder wiki command allows you to search the [Pathfinder Wiki](https://pathfinderwiki.com/wiki/Pathfinder_Wiki) without leaving the discord channel.
 
