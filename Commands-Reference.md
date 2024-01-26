@@ -2,7 +2,7 @@ This following pages serves as a reference for the bots commands.
 
 # Dice Commands
 
-### roll, r
+### roll, r - Rolls one or more dies.
 
 Usage: .roll <die expression>
 
@@ -35,6 +35,26 @@ Operators:
 **adv** - Choses the die with advantage from a roll of two dies.
 
 **dis** - Choses the die with disadvantage from a roll of two dies.
+
+### roll_advantage, ra - Rolls a die with advantage.
+
+Unlike the `roll` command you can only use this command with a single die.
+
+The command will roll the die two times and picks the one which has advantage (is greater than the other).
+
+```
+.roll_advantage d20
+```
+
+### roll_disadvantage, rd - Rolls a die with disadvantage.
+
+Unlike the `roll` command you can only use this command with a single die.
+
+The command will roll the die two times and picks the one which has disadvantage (is lesser than the other).
+
+```
+.roll_disadvantage d20
+```
 
 
 
